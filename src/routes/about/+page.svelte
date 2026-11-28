@@ -46,6 +46,7 @@
 					<li>Founder of <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">CRACK (凿壁而入)</a>, a social-first explainer video channel</li>
 					<li>Content consultant for independent media outlets, including 81st Media and The Valley 101</li>
 				</ul>
+				<p class="disclosure">Disclosure: Li's work receives no funding from any government, political party or foundation, including groups tied to the AI industry or the AI safety movement.</p>
 			</div>
 
 			<div class="career-section">
@@ -215,6 +216,14 @@
 
 	.career-list li:last-child {
 		margin-bottom: 0;
+	}
+
+	.disclosure {
+		font-size: 0.9rem;
+		line-height: 1.6;
+		color: #6b7280;
+		margin-top: 1rem;
+		font-style: italic;
 	}
 
 	/* Contact Section */
