@@ -42,7 +42,7 @@
 			<div class="career-section">
 				<h3>Currently</h3>
 				<ul class="career-list">
-					<li>Contributing Writer at <a href="https://theinitium.com/author/jinpengli-zh-hans/" target="_blank" rel="noopener noreferrer">Initium Media</a>, writing long-form reporting on technology, politics and the people they affect</li>
+					<li>Contributing Writer at <a href="https://theinitium.com/author/jinpengli-zh-hans/" target="_blank" rel="noopener noreferrer">Initium Media</a>, writing longer reported articles on technology, politics and the people they affect</li>
 					<li>Founder of <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">CRACK (凿壁而入)</a>, a social-first explainer video channel</li>
 					<li>Content consultant for independent media outlets, including 81st Media and The Valley 101</li>
 				</ul>
