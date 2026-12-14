@@ -1,5 +1,6 @@
 <script>
-	import recentWork from '$lib/data/feature-writing.json';
+	import data from '$lib/data/feature-writing.json';
+	const { outlets } = data;
 </script>
 
 <svelte:head>
@@ -7,210 +8,289 @@
 </svelte:head>
 
 <div class="container">
-	<div class="hero">
-		<p class="hero-label-small">I write human-driven narratives,</p>
-		<p class="hero-label">covering US politics, tech, and business</p>
-	</div>
+	<div class="two-column">
+		<!-- Left column: Intro -->
+		<div class="intro">
+			<p class="intro-small">I write human-driven narratives,</p>
+			<h1 class="intro-large">covering US<br />politics and tech</h1>
+		</div>
 
-	<div class="stories-grid">
-		{#each recentWork as work}
-			<div class="story-card">
-				<div class="story-image">
-					<img src={work.image} alt={work.titleChinese} />
-				</div>
-				<div class="story-body">
-					<div class="story-meta">
-						<span class="story-publication">{work.publication}</span>
-						<span class="story-date">{work.date}</span>
-					</div>
-					<h2 class="story-title">{work.titleChinese} <span class="story-title-english">{work.titleEnglish}</span></h2>
-					{#if work.description}
-						<div class="story-links">{@html work.description}</div>
+		<!-- Right column: Article list -->
+		<div class="article-list">
+			{#each outlets as outlet}
+				<section class="outlet-section">
+					<h2 class="outlet-header">
+						<span class="outlet-name-en">{outlet.nameEn}</span>
+						<span class="outlet-name-zh" lang="zh">{outlet.nameZh}</span>
+					</h2>
+
+					<ul class="articles">
+						{#each outlet.articles as article}
+							<li class="article-item">
+								<a href={article.url} target="_blank" rel="noopener noreferrer" class="article-title" lang="zh">
+									{article.titleZh}
+								</a>
+								<span class="article-meta">
+									{article.titleEn} <span class="article-date">— {article.date}</span>
+								</span>
+
+								{#if article.podcasts && article.podcasts.length > 0}
+									{#each article.podcasts as podcast}
+										<div class="podcast-item">
+											<div class="podcast-title-row">
+												<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#555555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="podcast-icon">
+													<path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+													<path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path>
+													<path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+												</svg>
+												<a href={podcast.url} target="_blank" rel="noopener noreferrer" class="podcast-title" lang="zh">
+													<span class="visually-hidden">Podcast: </span>{podcast.titleZh}
+												</a>
+											</div>
+											<span class="podcast-meta">
+												{podcast.titleEn}
+											</span>
+										</div>
+									{/each}
+								{/if}
+							</li>
+						{/each}
+					</ul>
+
+					{#if outlet.moreUrl}
+						<p class="more-link">
+							more writing at <a href={outlet.moreUrl} target="_blank" rel="noopener noreferrer">{outlet.nameEn}</a>
+						</p>
 					{/if}
-				</div>
-			</div>
-		{/each}
+				</section>
+			{/each}
+		</div>
 	</div>
 </div>
 
 <style>
 	.container {
-		max-width: 1200px;
+		max-width: 1124px;
 		margin: 0 auto;
-		padding: 2rem 0 4rem 0;
+		padding: 0;
 	}
 
-	/* Hero */
-	.hero {
+	.two-column {
+		padding-top: 72px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 56px 80px;
+	}
+
+	/* Left column: Intro */
+	.intro {
+		flex: 0 0 340px;
+		min-width: 0;
+	}
+
+	.intro-small {
+		margin: 0 0 10px;
+		font-family: 'Manrope', var(--font-heading), sans-serif;
+		font-size: 16px;
+		line-height: 1.5;
+		color: #111111;
 		text-align: left;
-		margin-bottom: 6rem;
-		max-width: 450px;
-		padding-top: 2rem;
 	}
 
-	.hero-label-small {
-		font-size: 1rem;
-		font-family: var(--font-heading);
-		font-weight: 500;
-		color: #111827;
-		letter-spacing: 0;
-		line-height: 1.4;
-		margin: 0 0 0.5rem 0;
-	}
-
-	.hero-label {
-		font-size: 2.5rem;
-		font-family: var(--font-heading);
-		font-weight: 700;
-		color: #111827;
-		letter-spacing: -0.02em;
-		line-height: 1.2;
-		margin: 0 0 2.5rem 0;
-	}
-
-	.tagline {
-		font-size: 0.875rem;
-		font-family: var(--font-body);
-		color: #9ca3af;
-		line-height: 1.9;
+	.intro-large {
 		margin: 0;
+		font-family: 'Manrope', var(--font-heading), sans-serif;
+		font-weight: 700;
+		font-size: 38px;
+		line-height: 1.15;
+		letter-spacing: -0.02em;
+		max-width: 340px;
+		color: #111111;
+		text-align: left;
 	}
 
-	.tagline a {
-		color: #374151;
+	/* Right column: Article list */
+	.article-list {
+		flex: 1 1 400px;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 44px;
+	}
+
+	/* Outlet section */
+	.outlet-section {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.outlet-header {
+		margin: 0 0 22px;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 4px 14px;
+		font-weight: 400;
+	}
+
+	.outlet-name-en {
+		font-family: 'Manrope', var(--font-heading), sans-serif;
+		font-size: 28px;
+		font-weight: 600;
+		line-height: 1.15;
+		color: #111111;
+	}
+
+	.outlet-name-zh {
+		font-family: var(--font-chinese);
+		font-size: 17px;
+		color: #555555;
+	}
+
+	/* Articles list */
+	.articles {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	.article-item {
+		display: flex;
+		flex-direction: column;
+		gap: 3px;
+	}
+
+	.article-title {
+		font-family: var(--font-chinese);
+		font-size: 15px;
+		line-height: 1.55;
+		color: #111111;
 		text-decoration: underline;
+		text-decoration-thickness: 1px;
 		text-underline-offset: 3px;
 	}
 
-	.tagline a:hover {
-		color: #F85C03;
+	.article-title:hover {
+		color: #B4321A;
 	}
 
-	/* Grid */
-	.stories-grid {
-		display: grid;
-		grid-template-columns: repeat(3, 1fr);
-		gap: 2.5rem 2rem;
-	}
-
-	.story-card {
-		display: flex;
-		flex-direction: column;
-	}
-
-	.story-image {
-		width: 100%;
-		aspect-ratio: 16 / 10;
-		overflow: hidden;
-		border-radius: 8px;
-		background: #f3f4f6;
-		margin-bottom: 0.875rem;
-	}
-
-	.story-image img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		transition: transform 0.3s ease;
-	}
-
-	.story-card:hover .story-image img {
-		transform: scale(1.03);
-	}
-
-	.story-body {
-		display: flex;
-		flex-direction: column;
-		gap: 0.3rem;
-	}
-
-	.story-meta {
-		display: flex;
-		gap: 0.6rem;
-		align-items: center;
-	}
-
-	.story-publication {
-		font-size: 0.72rem;
-		font-family: var(--font-heading);
-		font-weight: 600;
-		color: #F85C03;
-		text-transform: uppercase;
-		letter-spacing: 0.06em;
-	}
-
-	.story-date {
-		font-size: 0.72rem;
-		font-family: var(--font-heading);
-		color: #9ca3af;
-	}
-
-	.story-title {
-		font-size: 1rem;
-		font-family: 'SimSun', '宋体', serif;
-		color: #111827;
-		margin: 0;
-		line-height: 1.6;
-		font-weight: 400;
-	}
-
-	.story-title-english {
-		font-size: 0.85rem;
-		font-family: var(--font-heading);
-		color: #6b7280;
-		margin: 0.2rem 0 0 0;
-		line-height: 1.4;
-		font-weight: 400;
-	}
-
-	.story-links {
-		font-size: 0.82rem;
-		font-family: var(--font-heading);
-		line-height: 1.8;
-		margin-top: 0.1rem;
-	}
-
-	.story-links :global(strong) {
-		display: none;
-	}
-
-	.story-links :global(a) {
-		color: #6b7280;
-		text-decoration: none;
-		display: block;
+	.article-meta {
+		font-family: 'Manrope', var(--font-heading), sans-serif;
+		font-size: 12px;
 		line-height: 1.5;
+		color: #555555;
 	}
 
-	.story-links :global(a:hover) {
-		color: #111827;
+	.article-date {
+		color: #757575;
+	}
+
+	/* Podcast items */
+	.podcast-item {
+		margin: 3px 0 0 4px;
+		padding-left: 14px;
+		border-left: 1px solid #D6D2CC;
+		display: flex;
+		flex-direction: column;
+		gap: 1px;
+	}
+
+	.podcast-title-row {
+		display: flex;
+		gap: 7px;
+		align-items: flex-start;
+	}
+
+	.podcast-icon {
+		flex: 0 0 auto;
+		margin-top: 4px;
+	}
+
+	.podcast-title {
+		font-family: var(--font-chinese);
+		font-size: 13px;
+		line-height: 1.5;
+		color: #333333;
 		text-decoration: underline;
-		text-underline-offset: 2px;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 3px;
 	}
 
-	.story-links :global(br) {
-		display: none;
+	.podcast-title:hover {
+		color: #B4321A;
 	}
 
-	/* Mobile */
+	.podcast-meta {
+		margin-left: 20px;
+		font-family: 'Manrope', var(--font-heading), sans-serif;
+		font-size: 11px;
+		line-height: 1.45;
+		color: #555555;
+	}
+
+	.podcast-date {
+		color: #757575;
+	}
+
+	/* More link */
+	.more-link {
+		margin: 20px 0 0;
+		font-family: 'Manrope', var(--font-heading), sans-serif;
+		font-size: 14px;
+		color: #111111;
+	}
+
+	.more-link a {
+		color: #111111;
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 3px;
+	}
+
+	.more-link a:hover {
+		color: #B4321A;
+	}
+
+	/* Visually hidden for screen readers */
+	.visually-hidden {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+	}
+
+	/* Mobile responsive */
 	@media (max-width: 768px) {
-		.hero {
-			margin-bottom: 3rem;
-			padding-top: 1rem;
+		.two-column {
+			padding-top: 32px;
+			flex-direction: column;
+			gap: 40px;
 		}
 
-		.tagline {
-			font-size: 0.95rem;
+		.intro {
+			flex: none;
 		}
 
-		.stories-grid {
-			grid-template-columns: 1fr;
-			gap: 2.5rem;
+		.intro-large {
+			font-size: 32px;
+			max-width: none;
 		}
-	}
 
-	@media (min-width: 769px) and (max-width: 1024px) {
-		.stories-grid {
-			grid-template-columns: repeat(2, 1fr);
+		.article-list {
+			flex: none;
+		}
+
+		.outlet-name-en {
+			font-size: 28px;
+			font-weight: 600;
+		}
+
+		.outlet-name-zh {
+			font-size: 18px;
 		}
 	}
 </style>
