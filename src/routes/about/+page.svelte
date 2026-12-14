@@ -58,7 +58,7 @@
 					Li came to data journalism in search of narratives that last and hold up, the kind built on databases and documents. AI has since accelerated that craft, putting data-driven storytelling within reach of more newsrooms than ever. Yet even work with real staying power can go unheard. What he looks for now is a narrative people choose to trust, one carried by a voice they know and a relationship they can return to.
 				</p>
 				<p>
-					Li holds a master's degree in journalism and media from the University of Texas at Austin. He also trained at Investigative Reporters & Editors, with support from the Dow Jones News Fund. He has served as a judge for several major journalism competitions.
+					Li holds a master's degree in journalism and media from the University of Texas at Austin. He also trained at Investigative Reporters & Editors, with support from the Dow Jones News Fund.
 				</p>
 			</div>
 		</div>
