@@ -30,13 +30,10 @@
 		</div>
 		<div class="intro-content">
 			<p>
-				Jinpeng "JP" Li is a creator journalist based in New York. He covers how AI is changing people's lives, and the money and politics driving it. He reports for news outlets and runs his own video channel, and he treats both as parts of the same practice.
+				Jinpeng "JP" Li is a creator journalist based in New York. He covers how AI is changing people's lives, and the money and politics driving it. He reports for news outlets and runs his own media brand, and he treats both as parts of the same practice.
 			</p>
 			<p>
-				Still, even the most durable work can go unheard. What he looks for now is a narrative people choose to trust, one carried by a voice they know and a relationship they can return to. Li wants to reach people in the new formats where they now get their news. He is part of a growing number of reporters who have built their own newsletters, podcasts and video channels, and who see the relationship with their audience as part of the work itself.
-			</p>
-			<p>
-				That's why he started <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a new media brand that explains Silicon Valley and Wall Street.
+				Even the most durable reporting can go unheard. Li wants his work to reach people in the formats where they now get their news, through a voice they know and a relationship they can return to. He is part of a growing number of reporters building their own newsletters, podcasts and video channels, and he runs his own, <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>.
 			</p>
 
 			<div class="career-section">
