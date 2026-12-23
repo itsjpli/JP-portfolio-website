@@ -30,23 +30,22 @@
 		</div>
 		<div class="intro-content">
 			<p>
-				Jinpeng "JP" Li is a creator journalist based in New York. He covers AI and the forces around it, from the technology itself to the money and politics that shape it. He reports for news outlets and runs his own video channel, and he treats both as parts of the same practice.
+				Jinpeng "JP" Li is a creator journalist based in New York. He covers how AI is changing people's lives, and the money and politics driving it. He reports for news outlets and runs his own video channel, and he treats both as parts of the same practice.
 			</p>
 			<p>
-				More and more people now get their news from short video. Li believes journalism has to follow that attention, and he sees each new medium as a chance to test a new way of reporting. Like a growing number of reporters who have built their own newsletters, podcasts and video channels, he treats the relationship with his audience as part of the work itself.
+				Still, even the most durable work can go unheard. What he looks for now is a narrative people choose to trust, one carried by a voice they know and a relationship they can return to. Li wants to reach people in the new formats where they now get their news. He is part of a growing number of reporters who have built their own newsletters, podcasts and video channels, and who see the relationship with their audience as part of the work itself.
 			</p>
 			<p>
-				That belief led him to start <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">CRACK (凿壁而入)</a>, a Chinese-language video channel on Silicon Valley and Wall Street. Its name evokes chiseling through a wall, and the channel tries to do the same to the news. Each video starts from a story people are already talking about, then digs into the details and nuance the headlines leave out, building the explanation around his own observations.
+				That's why he started <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a new media brand that explains Silicon Valley and Wall Street. Each video starts from a story people are already talking about, then digs into the details the headlines leave out, building on his own observations.
 			</p>
 
 			<div class="career-section">
 				<h3>Currently</h3>
 				<ul class="career-list">
-					<li>Contributing Writer at <a href="https://theinitium.com/author/jinpengli-zh-hans/" target="_blank" rel="noopener noreferrer">Initium Media</a>, writing longer reported articles on technology, politics and the people they affect</li>
-					<li>Founder of <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">CRACK (凿壁而入)</a>, a social-first explainer video channel</li>
+					<li>Staff writer at <a href="https://theinitium.com/author/jinpengli-zh-hans/" target="_blank" rel="noopener noreferrer">Initium Media</a>, writing longer reported articles on technology, politics and the people they affect</li>
+					<li>Founder of <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a social-first explainer video channel</li>
 					<li>Content consultant for independent media outlets, including 81st Media and The Valley 101</li>
 				</ul>
-				<p class="disclosure">Disclosure: Li's work receives no funding from any government, political party or foundation, including groups tied to the AI industry or the AI safety movement.</p>
 			</div>
 
 			<div class="career-section">
@@ -55,7 +54,7 @@
 					Li has worked across newsrooms and beats, on local, national and foreign assignments. As a data journalist, he was a data graphics fellow at <a href="https://www.businessinsider.com/author/jinpeng-li" target="_blank" rel="noopener noreferrer">Business Insider</a> and a data reporting fellow at <a href="https://www.washingtonpost.com/people/jinpeng-li/" target="_blank" rel="noopener noreferrer">The Washington Post</a> and the <a href="https://investigativereportingworkshop.org/" target="_blank" rel="noopener noreferrer">Investigative Reporting Workshop</a>. He began his career as a business reporter at Caixin Media and Yicai in Shanghai.
 				</p>
 				<p>
-					Li came to data journalism in search of narratives that last and hold up, the kind built on databases and documents. AI has since accelerated that craft, putting data-driven storytelling within reach of more newsrooms than ever. Yet even work with real staying power can go unheard. What he looks for now is a narrative people choose to trust, one carried by a voice they know and a relationship they can return to.
+					Li came to data journalism in search of narratives that last and hold up, the kind built on databases and documents. AI has since accelerated that craft, putting data-driven storytelling within reach of more newsrooms than ever.
 				</p>
 				<p>
 					Li holds a master's degree in journalism and media from the University of Texas at Austin. He also trained at Investigative Reporters & Editors, with support from the Dow Jones News Fund.
