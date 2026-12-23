@@ -27,32 +27,25 @@
 					<ul class="articles">
 						{#each outlet.articles as article}
 							<li class="article-item">
-								<a href={article.url} target="_blank" rel="noopener noreferrer" class="article-title" lang="zh">
-									{article.titleZh}
-								</a>
+								<div class="article-title-row">
+									<a href={article.url} target="_blank" rel="noopener noreferrer" class="article-title" lang="zh">
+										{article.titleZh}
+									</a>
+									{#if article.podcasts && article.podcasts.length > 0}
+										<span class="podcast-divider">|</span>
+										<a href={article.podcasts[0].url} target="_blank" rel="noopener noreferrer" class="podcast-link">
+											<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+												<path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+												<path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path>
+												<path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+											</svg>
+											<span>Podcast</span>
+										</a>
+									{/if}
+								</div>
 								<span class="article-meta">
 									{article.titleEn} <span class="article-date">— {article.date}</span>
 								</span>
-
-								{#if article.podcasts && article.podcasts.length > 0}
-									{#each article.podcasts as podcast}
-										<div class="podcast-item">
-											<div class="podcast-title-row">
-												<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#555555" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="podcast-icon">
-													<path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
-													<path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path>
-													<path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
-												</svg>
-												<a href={podcast.url} target="_blank" rel="noopener noreferrer" class="podcast-title" lang="zh">
-													<span class="visually-hidden">Podcast: </span>{podcast.titleZh}
-												</a>
-											</div>
-											<span class="podcast-meta">
-												{podcast.titleEn}
-											</span>
-										</div>
-									{/each}
-								{/if}
 							</li>
 						{/each}
 					</ul>
@@ -174,7 +167,7 @@
 	}
 
 	.article-title:hover {
-		color: #B4321A;
+		color: #F85C03;
 	}
 
 	.article-meta {
@@ -188,51 +181,37 @@
 		color: #757575;
 	}
 
-	/* Podcast items */
-	.podcast-item {
-		margin: 3px 0 0 4px;
-		padding-left: 14px;
-		border-left: 1px solid #D6D2CC;
+	/* Article title row with podcast link */
+	.article-title-row {
 		display: flex;
-		flex-direction: column;
-		gap: 1px;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0;
 	}
 
-	.podcast-title-row {
-		display: flex;
-		gap: 7px;
-		align-items: flex-start;
+	.podcast-divider {
+		margin: 0 8px;
+		color: #D6D2CC;
+		font-size: 14px;
 	}
 
-	.podcast-icon {
-		flex: 0 0 auto;
-		margin-top: 4px;
-	}
-
-	.podcast-title {
-		font-family: var(--font-chinese);
-		font-size: 13px;
-		line-height: 1.5;
-		color: #333333;
-		text-decoration: underline;
-		text-decoration-thickness: 1px;
-		text-underline-offset: 3px;
-	}
-
-	.podcast-title:hover {
-		color: #B4321A;
-	}
-
-	.podcast-meta {
-		margin-left: 20px;
+	.podcast-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 5px;
 		font-family: 'Manrope', var(--font-heading), sans-serif;
-		font-size: 11px;
-		line-height: 1.45;
-		color: #555555;
+		font-size: 13px;
+		color: #757575;
+		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 
-	.podcast-date {
-		color: #757575;
+	.podcast-link:hover {
+		color: #F85C03;
+	}
+
+	.podcast-link svg {
+		flex-shrink: 0;
 	}
 
 	/* More link */
@@ -251,16 +230,7 @@
 	}
 
 	.more-link a:hover {
-		color: #B4321A;
-	}
-
-	/* Visually hidden for screen readers */
-	.visually-hidden {
-		position: absolute;
-		width: 1px;
-		height: 1px;
-		overflow: hidden;
-		clip: rect(0 0 0 0);
+		color: #F85C03;
 	}
 
 	/* Mobile responsive */
