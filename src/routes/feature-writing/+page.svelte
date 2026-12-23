@@ -39,7 +39,7 @@
 												<path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path>
 												<path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
 											</svg>
-											<span>Podcast</span>
+											<span class="podcast-text">Podcast</span>
 										</a>
 									{/if}
 								</div>
@@ -261,6 +261,18 @@
 
 		.outlet-name-zh {
 			font-size: 18px;
+		}
+
+		.article-title-row {
+			flex-wrap: nowrap;
+		}
+
+		.podcast-text {
+			display: none;
+		}
+
+		.podcast-link {
+			gap: 0;
 		}
 	}
 </style>

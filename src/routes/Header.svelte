@@ -17,7 +17,10 @@
 		</nav>
 
 		<div class="right">
-			<a href="https://theabacus.substack.com/" target="_blank" rel="noopener noreferrer" class="newsletter-btn">Join my newsletter</a>
+			<a href="https://theabacus.substack.com/" target="_blank" rel="noopener noreferrer" class="newsletter-btn">
+				<span class="newsletter-full">Join my newsletter</span>
+				<span class="newsletter-short">Newsletter</span>
+			</a>
 		</div>
 	</header>
 </div>
@@ -123,6 +126,39 @@
 		background-color: #F85C03;
 		color: #ffffff;
 		border-color: #F85C03;
+	}
+
+	.newsletter-short {
+		display: none;
+	}
+
+	/* Mobile responsive */
+	@media (max-width: 768px) {
+		header {
+			width: 95%;
+			padding: 0 1rem;
+		}
+
+		.center {
+			gap: 1rem;
+		}
+
+		.nav-link {
+			font-size: 0.85rem;
+		}
+
+		.newsletter-btn {
+			padding: 0.4rem 0.75rem;
+			font-size: 0.8rem;
+		}
+
+		.newsletter-full {
+			display: none;
+		}
+
+		.newsletter-short {
+			display: inline;
+		}
 	}
 
 </style>

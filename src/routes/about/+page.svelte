@@ -36,14 +36,14 @@
 				Still, even the most durable work can go unheard. What he looks for now is a narrative people choose to trust, one carried by a voice they know and a relationship they can return to. Li wants to reach people in the new formats where they now get their news. He is part of a growing number of reporters who have built their own newsletters, podcasts and video channels, and who see the relationship with their audience as part of the work itself.
 			</p>
 			<p>
-				That's why he started <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a new media brand that explains Silicon Valley and Wall Street. Each video starts from a story people are already talking about, then digs into the details the headlines leave out, building on his own observations.
+				That's why he started <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a new media brand that explains Silicon Valley and Wall Street.
 			</p>
 
 			<div class="career-section">
 				<h3>Currently</h3>
 				<ul class="career-list">
 					<li>Feature writer at <a href="https://theinitium.com/author/jinpengli-zh-hans/" target="_blank" rel="noopener noreferrer">Initium Media</a>, writing longer reported articles on technology, politics and the people they affect</li>
-					<li>Founder of <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a social-first explainer video channel</li>
+					<li>Founder of <a href="https://xhslink.cn/m/2mIsSqUtxNN" target="_blank" rel="noopener noreferrer">Party Wall (凿壁而入)</a>, a social-first media brand</li>
 					<li>Content consultant for independent media outlets, including 81st Media and The Valley 101</li>
 				</ul>
 			</div>
@@ -51,10 +51,7 @@
 			<div class="career-section">
 				<h3>Previously</h3>
 				<p>
-					Li has worked across newsrooms and beats, on local, national and foreign assignments. As a data journalist, he was a data graphics fellow at <a href="https://www.businessinsider.com/author/jinpeng-li" target="_blank" rel="noopener noreferrer">Business Insider</a> and a data reporting fellow at <a href="https://www.washingtonpost.com/people/jinpeng-li/" target="_blank" rel="noopener noreferrer">The Washington Post</a> and the <a href="https://investigativereportingworkshop.org/" target="_blank" rel="noopener noreferrer">Investigative Reporting Workshop</a>. He began his career as a business reporter at Caixin Media and Yicai in Shanghai.
-				</p>
-				<p>
-					Li came to data journalism in search of narratives that last and hold up, the kind built on databases and documents. AI has since accelerated that craft, putting data-driven storytelling within reach of more newsrooms than ever.
+					Li has worked across newsrooms and beats, on local, national and foreign assignments. He came to data journalism in search of narratives that last and hold up, the kind built on databases and documents. He was a data graphics fellow at <a href="https://www.businessinsider.com/author/jinpeng-li" target="_blank" rel="noopener noreferrer">Business Insider</a> and a data reporting fellow at <a href="https://www.washingtonpost.com/people/jinpeng-li/" target="_blank" rel="noopener noreferrer">The Washington Post</a> and the <a href="https://investigativereportingworkshop.org/" target="_blank" rel="noopener noreferrer">Investigative Reporting Workshop</a>. He began his career as a business reporter at Caixin Media and Yicai in Shanghai.
 				</p>
 				<p>
 					Li holds a master's degree in journalism and media from the University of Texas at Austin. He also trained at Investigative Reporters & Editors, with support from the Dow Jones News Fund.
